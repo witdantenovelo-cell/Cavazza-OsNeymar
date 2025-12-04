@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poluição dos Mares 🌊</title>
+  <link rel="stylesheet" href="style.css">
+    <!-- Bibliotecas -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.8.0/dist/tf.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+
+  <!-- Script principal -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>🌊 Poluição dos Mares</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#curiosidades">Curiosidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h2>Proteja nossos oceanos!</h2>
+    <p>Descubra curiosidades e aprenda mais sobre os impactos da poluição nos mares.</p>
+  </section>
+
+  <section id="curiosidades">
+    <h3>Curiosidades sobre a Poluição Marinha</h3>
+    <div class="curiosidades">
+
+      <div class="card">
+        <img src="static/20251111_1404_Lixo Marinho Realista_simple_compose_01k9sxzsm3ew0bjwxbxe69fbsn.png" alt="Lixo no mar">
+        <p>Mais de 8 milhões de toneladas de plástico acabam nos oceanos todos os anos.</p>
+      </div>
+
+      <div class="card">
+        <img src="static/20251111_1410_Tartaruga e Lixo Marinho_simple_compose_01k9sy88xxf42aqcx5xdv2yx1q (1).png" alt="Tartaruga com lixo">
+        <p>Animais marinhos confundem plásticos com alimentos, o que causa a morte de milhares anualmente.</p>
+      </div>
+
+      <div class="card">
+        <img src="static/20251111_1413_Microplásticos Realistas_simple_compose_01k9sydvwwf9bbm3n8xy97xjkn.png" alt="Microplásticos">
+        <p>Os microplásticos são tão pequenos que já foram encontrados até em peixes e sal de cozinha.</p>
+      </div>
+
+      <div class="card">
+        <img src="static/20251111_1417_Limpeza de Praias_simple_compose_01k9symk66fq2afddpkbk17zmd.png" alt="Limpeza de praias">
+        <p>Campanhas de limpeza de praias ajudam a reduzir a poluição e a conscientizar a população.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h3>Experimente nossa tecnologia</h3>
+    <div class="botoes">
+      <button class="btn" id="abrirIA">🤖 IA de Reconhecimento</button>
+      <button class="btn" id="btnAbrirChatbot">💬 Chat-Bot</button>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <p>Feito com 💙 para ajudar a salvar os oceanos | © 2025 - Projeto Ambiental</p>
+  </footer>
+
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="Robert"
+  agent-id="d396cafd-0d12-4f5a-bed2-ddbb355260d5"
+  language-code="pt-br"
+></df-messenger>
+
+    <!-- Modal da câmera (inicialmente escondido) -->
+  <div id="cameraModal" class="modal" aria-hidden="true" style="display:none;">
+    <div class="modal-content">
+      <button id="fecharModal" class="botao-fechar" title="Fechar">❌</button>
+      <h2 class="modal-title">Reconhecimento Facial</h2>
+      <div class="video-wrap">
+        <video id="video" autoplay muted playsinline></video>
+      </div>
+      <div class="controls">
+        <button id="tirarFoto" class="botao-foto" title="Tirar foto">📸</button>
+      </div>
+      <p id="modalStatus" class="modal-status">Aguardando...</p>
+      <canvas id="fotoCanvas" style="display:none;"></canvas>
+    </div>
+  </div>
+
+</body>
+</html>
